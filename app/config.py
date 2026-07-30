@@ -1,0 +1,32 @@
+from pathlib import Path
+
+APP_NAME = "VisionGuard Person Detection"
+APP_VERSION = "1.0.0"
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+OUTPUT_DIR = PROJECT_ROOT / "output"
+SNAPSHOT_DIR = OUTPUT_DIR / "snapshots"
+VIDEO_DIR = OUTPUT_DIR / "videos"
+MODEL_DIR = PROJECT_ROOT / "models"
+
+DEFAULT_CAMERA_INDEX = 0
+DEFAULT_CONFIDENCE = 0.45
+DEFAULT_WIDTH = 1280
+DEFAULT_HEIGHT = 720
+DEFAULT_MODEL = "yolo11n.pt"
+DEFAULT_IMAGE_SIZE = 640
+
+FRAME_QUEUE_SIZE = 2
+STATUS_QUEUE_SIZE = 30
+
+BG = "#10141c"
+PANEL = "#171d28"
+PANEL_ALT = "#202838"
+TEXT = "#edf2f7"
+MUTED = "#9aa8ba"
+ACCENT = "#36c78f"
+ACCENT_HOVER = "#2fb27f"
+DANGER = "#f06464"
+WARNING = "#f4b860"
+BORDER = "#303b4d"
+VIDEO_BG = "#090c11"

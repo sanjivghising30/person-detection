@@ -1,0 +1,20 @@
+{
+  "project": "VisionGuard Person Detection",
+  "version": "1.0.0",
+  "python_files_validated": {
+    "app/__init__.py": "syntax OK",
+    "app/camera.py": "syntax OK",
+    "app/config.py": "syntax OK",
+    "app/detectors.py": "syntax OK",
+    "app/gui.py": "syntax OK",
+    "check_system.py": "syntax OK",
+    "main.py": "syntax OK"
+  },
+  "file_count": 17,
+  "reliability_checks": [
+    "Tkinter state is accessed only on the UI thread",
+    "Confidence updates use a thread-safe lock",
+    "Frame queue drops stale frames to keep the UI responsive",
+    "Camera and video writer resources are released on shutdown"
+  ]
+}
